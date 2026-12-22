@@ -3,7 +3,7 @@
   /* ============ RILIS ============
      Saat merilis versi baru: unggah installer ke Storage server Dentiva (bucket "downloads", api.dentiva.id)
      dengan nama asli hasil build, lalu ganti VERSION di bawah. */
-  var VERSION = "1.12.0";
+  var VERSION = "1.14.0";
   var BASE = "https://api.dentiva.id/storage/v1/object/public/downloads/";
   var FILES = {
     windows: "Dentiva_" + VERSION + "_x64-setup.exe",
