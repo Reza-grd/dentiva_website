@@ -10,6 +10,7 @@ Situs statis murni (HTML, CSS, dan JavaScript dalam satu file). Tidak perlu `npm
 |------|--------|
 | `index.html` | Halaman utama, termasuk Kebijakan Privasi (`#kebijakan-privasi`) dan Syarat & Ketentuan (`#syarat-ketentuan`) |
 | `unduh.html` | Halaman unduhan aplikasi desktop Windows & macOS (`/unduh`) |
+| `panduan/` | Buku panduan pengguna (`/panduan`). Hasil `marketing/buku-panduan/skrip/terbit.mjs` di repo aplikasi, jangan disunting langsung |
 | `dentiva-app-icon.png` | Ikon aplikasi desktop (dipakai di halaman unduhan) |
 | `404.html` | Halaman "tidak ditemukan" |
 | `og-image.png` | Gambar preview saat link dibagikan (WhatsApp, Facebook, LinkedIn) |
